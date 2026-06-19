@@ -10,10 +10,6 @@ function Home() {
             Learn New Skills Online
           </h1>
 
-          <p className="mb-6 text-gray-600">
-            Explore top courses and boost your career.
-          </p>
-
           <Link
             to="/courses"
             className="bg-blue-600 text-white px-6 py-3 rounded"

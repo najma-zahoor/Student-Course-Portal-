@@ -3,12 +3,12 @@ import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
-import Home from "./pages/Home";
-import Courses from "./pages/Courses";
-import CourseDetails from "./pages/CourseDetails";
-import About from "./pages/About";
-import Contact from "./pages/Contact";
-import NotFound from "./pages/NotFound";
+import Home from "./Pages/Home";
+import Courses from "./Pages/Courses";
+import CourseDetails from "./Pages/CourseDetails";
+import About from "./Pages/About";
+import Contact from "./Pages/Contact";
+import NotFound from "./Pages/NotFound";
 
 function App() {
   return (

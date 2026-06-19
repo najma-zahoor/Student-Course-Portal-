@@ -7,7 +7,7 @@ function Contact() {
       </h1>
 
       <p className="mt-4">
-        Email: support@courseportal.com
+        Email: studentcourseportal@gmail.com
       </p>
 
       <p>Phone: +92 300 1234567</p>

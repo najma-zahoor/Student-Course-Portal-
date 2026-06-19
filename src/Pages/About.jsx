@@ -7,7 +7,7 @@ function About() {
 
       <p className="mt-4">
         We provide high-quality online courses
-        for students worldwide.
+        for students.
       </p>
     </div>
   );
